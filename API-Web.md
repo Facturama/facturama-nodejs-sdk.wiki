@@ -122,9 +122,7 @@ Facturama.Clients.Create(
 
 ```javascript
 
-$params = [];
-$result = $facturama->get('api/BranchOffice', $params);
-printf('<pre>%s<pre>', var_export($result, true));
+
 
 ```
 
